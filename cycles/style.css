@@ -1,0 +1,165 @@
+/* General CSS */
+body {
+    margin: 0;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    background-color: #000;
+}
+
+p {
+    font-family: 'basis_grotesque_mono_proRg', sans-serif;
+}
+
+h1 {
+    font-family: 'basis_grotesque_mono_proRg', sans-serif;
+    font-size: 1.5rem;
+    line-height: 4rem;
+    color: #f4f3e1;
+}
+
+a {
+    font-family: 'basis_grotesque_mono_probold', sans-serif;
+    color: #f4f3e1;
+    transition: color 0.5s ease;
+}
+
+a:hover {
+    color: #000;
+}
+
+hr {
+    display: block; height: 1px;
+    border: 0; border-top: 1px solid #f4f3e1;
+    margin: 1em 0; padding: 0;
+}
+    /*background-size: calc(100% + 25px) calc(100% + 15px); /* Ensure it covers the move */
+
+/* Landing Section */
+.landing {
+    background: url('images/topobg-desktop.jpg') no-repeat left center;
+    background-size: cover;
+    height: calc(100vh - 12rem);
+    width: calc(100% + 25px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo {
+    opacity: 0;
+    transition: opacity 1s ease;
+    width: 50%; /* Scale logo to fit within the view */
+    max-width: 300px; /* Ensure it doesn't get too large */
+    height: auto;
+    margin-top: 1rem;
+}
+
+.tree {
+    overflow: hidden;
+    text-align: center;
+}
+.tree img {
+    width: 100%;
+}
+
+/* Content Bar */
+.content-bar {
+    background: #008648;
+    color: #f4f3e1;
+    padding: 0 4rem;
+    position: absolute;
+    height: 12rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap; /* Wrap content for better mobile formatting */
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.content-bar p {
+    margin: 0.5rem 1rem;
+    font-size: 1.1rem;
+}
+
+/* Information Section */
+.info-section {
+    background: #000;
+    color: #f4f3e1;
+    padding: 5rem 1rem;
+    max-width: 1280px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.info-section .info {
+    column-count: 2;
+    column-gap: 4rem;
+}
+
+.info-section p {    
+    font-family: 'basis_grotesque_proregular';
+    margin-bottom: 1.4rem;
+    letter-spacing: .05rem;
+    line-height: 1.4rem;
+}
+
+/* Footer */
+.footer {
+    background: #008648;
+    color: #f4f3e1;
+    text-align: center;
+    padding: 4rem;
+}
+
+/* Mobile Specific */
+@media (max-width: 1160px) {
+    .content-bar {
+        padding: 0;
+    }
+    .content-bar p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 960px) {
+    .landing {
+        /*background: url('images/topobg-mobile.jpg') no-repeat left center;
+        /*background-size: calc(100% + 25px) calc(100% + 15px); /* Ensure it covers the move */
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+    }
+    
+    .logo {
+        width: 70%;
+        max-width: 250px;
+        margin-top: 0;
+    }
+
+    .content-bar {
+        height: auto;
+        padding: 3rem 1rem 2rem;
+    }
+
+    .content-bar p {
+        margin: 0.5rem 0; /* Adjust spacing for mobile */
+        width: 100%;
+    }
+
+    .info-section {
+        padding: 4rem 1rem;
+        width: 100%;
+    }
+
+    .info-section .info {
+        column-count: 1;
+    }
+
+    .tree img {
+        width: 150%;
+    }
+}
